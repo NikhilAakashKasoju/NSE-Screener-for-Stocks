@@ -1,0 +1,5 @@
+streamlit
+fyers-apiv3
+pandas
+pandas_ta
+requests
